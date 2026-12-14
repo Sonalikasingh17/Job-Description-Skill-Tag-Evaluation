@@ -1,0 +1,51 @@
+jd_id,correct_tags,wrong_tags,missing_required_skills
+JD001,Statistics; Microsoft Excel; Python,Teamwork,
+JD002,TypeScript; JavaScript; CSS,,React
+JD003,REST APIs; PostgreSQL; Node; Docker,Leadership,Git
+JD004,SEO; WordPress; Research; Content Writing,SAP,
+JD005,Email Marketing; Google Analytics; Canva; Copywriting; Social Media Marketing,Machine Learning,
+JD006,Design Systems; User Research; Wireframing; Figma,,
+JD007,Financial Modeling; Accounting; Microsoft Excel; GST,Kubernetes,
+JD008,Python; Statistics; SQL; PyTorch,Time Management,Machine Learning
+JD009,Zendesk; Customer Support; Written English,,Microsoft Excel
+JD010,Recruiting,,Interviewing; HR Operations
+JD011,SQL; Power BI; Data Cleaning; Python; Tableau; Microsoft Excel,Leadership,
+JD012,TypeScript; CSS; Git,Kubernetes,
+JD013,Python; Node,Problem Solving,PostgreSQL
+JD014,Research; SEO,,Content Writing
+JD015,Email Marketing; Copywriting; Google Analytics,Leadership,Canva
+JD016,Prototyping; Design Systems,,Figma
+JD017,Tally; Accounting; Financial Modeling,,
+JD018,Pandas; SQL; Machine Learning; PyTorch,Blockchain,
+JD019,Microsoft Excel; Customer Support,Teamwork,Written English
+JD020,Recruiting; Interviewing; Excel,,
+JD021,Tableau; Data Cleaning; SQL; Statistics,,
+JD022,Git; React; CSS; TypeScript; JS,,HTML
+JD023,Node; Docker; API; Python; PostgreSQL,Communication,
+JD024,WordPress; Copy Editing; SEO,,
+JD025,Email Marketing; Google Analytics; Canva,Leadership; Kubernetes,
+JD026,Design Systems; Wireframing; Figma,Leadership,
+JD027,Tally; Financial Modeling,Problem Solving,GST; Accounting
+JD028,Pandas; Python; PyTorch,,Machine Learning
+JD029,Microsoft Excel; Written English; Customer Support,,Zendesk
+JD030,Excel; Recruiting; HR Operations,Blockchain; Leadership,
+JD031,Data Cleaning; Python; Excel; Statistics,Communication,
+JD032,HTML; Git; React; JavaScript,,
+JD033,Node.js; Postgres; Python; Git,,
+JD034,WordPress; Content Writing; Research; SEO,,
+JD035,Google Analytics; Canva; Email Marketing; Social Media Marketing; Copywriting,Blockchain,
+JD036,Wireframing; Figma; User Research,,
+JD037,Financial Modelling; Accounting; Tally,,
+JD038,SQL; Python; Machine Learning; Pandas; PyTorch; Statistics,,
+JD039,Zendesk; Written English; Microsoft Excel; Customer Support,Teamwork,
+JD040,Recruiting; Microsoft Excel; Interviewing; HR Operations,Leadership; SAP,
+JD041,Data Cleaning; Microsoft Excel,Machine Learning,Power BI
+JD042,JavaScript; Git; React,,
+JD043,Node; Git,,REST APIs; PostgreSQL
+JD044,Research; Content Writing; SEO,SAP,Copy Editing
+JD045,Email Marketing; Social Media,,Copywriting
+JD046,Wireframing; Prototyping; User Research,Problem Solving,Design Systems; Figma
+JD047,Accounting; Excel; Tally; GST; Financial Modeling,SAP,
+JD048,PyTorch; SQL; Statistics; Python; Pandas; ML,,
+JD049,Written English; Zendesk,,Customer Support; Microsoft Excel
+JD050,Interviewing; Excel; HR Operations; Recruiting,,
